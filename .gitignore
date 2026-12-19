@@ -1,0 +1,35 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+secrets/
+credentials/
+
+# Local/private project material (never publish without explicit review)
+private/
+proprietary/
+source-private/
+.local/
+.localdata/
+*.local
+*.secret
+*.backup
+*.bak
+
+# Dependencies and generated files
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+.tmp/
+temp/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
