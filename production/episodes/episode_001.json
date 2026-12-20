@@ -1,0 +1,1002 @@
+{
+  "episode": {
+    "id": "GOW_S01E01",
+    "title_ru": "Искра в руинах",
+    "title_en": "The Spark in the Ruins",
+    "duration_seconds": 360,
+    "fps": 30,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "renderer": "BLENDER_EEVEE",
+    "target_age": "7-11",
+    "languages": [
+      "ru",
+      "en"
+    ],
+    "status": "development_script_not_final_production"
+  },
+  "continuity": {
+    "characters": [
+      "AYA",
+      "REEF"
+    ],
+    "environment": "CRYSTAL_FOREST",
+    "use_approved_master_assets_only": true,
+    "dialogue_lip_sync_requires_separate_facial_rig": true
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "start_seconds": 0,
+      "duration_seconds": 10,
+      "location": "CRYSTAL_FOREST",
+      "camera": {
+        "shot": "wide",
+        "movement": "slow_flyover"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": null,
+        "ru": "За горами, которых нет ни на одной карте, скрывается Хрустальный лес.",
+        "en": "Beyond the mountains missing from every map lies the Crystal Forest."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "forest_ambience",
+          "crystal_chimes"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "start_seconds": 10,
+      "duration_seconds": 10,
+      "location": "FOREST_PATH",
+      "camera": {
+        "shot": "medium",
+        "movement": "tracking"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Walking",
+          "facial_expression": "curious"
+        },
+        {
+          "id": "REEF",
+          "animation": "Walking",
+          "facial_expression": "cheerful"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Риф, ты уверен, что мы пришли туда?",
+        "en": "Reef, are you sure we're in the right place?"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "forest_theme",
+          "footsteps_grass"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "start_seconds": 20,
+      "duration_seconds": 10,
+      "location": "FOREST_PATH",
+      "camera": {
+        "shot": "medium",
+        "movement": "static"
+      },
+      "characters": [
+        {
+          "id": "REEF",
+          "animation": "Looking Around",
+          "facial_expression": "uncertain"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Конечно! Ну… почти уверен.",
+        "en": "Of course! Well… almost sure."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "forest_theme"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "start_seconds": 30,
+      "duration_seconds": 10,
+      "location": "FOREST_PATH",
+      "camera": {
+        "shot": "close",
+        "movement": "push_in"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Idle",
+          "facial_expression": "surprised"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Подожди. Мой кристалл светится.",
+        "en": "Wait. My crystal is glowing."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "crystal_pulse"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "start_seconds": 40,
+      "duration_seconds": 10,
+      "location": "FOREST_PATH",
+      "camera": {
+        "shot": "close",
+        "movement": "reaction_cut"
+      },
+      "characters": [
+        {
+          "id": "REEF",
+          "animation": "Surprised",
+          "facial_expression": "surprised"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Он так делает только рядом с древней магией!",
+        "en": "It only does that near ancient magic!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "magic_chime"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "start_seconds": 50,
+      "duration_seconds": 10,
+      "location": "CRYSTAL_TREE",
+      "camera": {
+        "shot": "wide",
+        "movement": "tilt_up"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Тогда почему лес гаснет?",
+        "en": "Then why is the forest going dark?"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "crystal_fade"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "start_seconds": 60,
+      "duration_seconds": 10,
+      "location": "CRYSTAL_TREE",
+      "camera": {
+        "shot": "medium",
+        "movement": "slow_push"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Reaching",
+          "facial_expression": "concerned"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Оно словно просит о помощи.",
+        "en": "It feels like it's asking for help."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "soft_magic"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "start_seconds": 70,
+      "duration_seconds": 10,
+      "location": "CRYSTAL_TREE",
+      "camera": {
+        "shot": "close",
+        "movement": "rack_focus"
+      },
+      "characters": [
+        {
+          "id": "REEF",
+          "animation": "Pointing",
+          "facial_expression": "excited"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Смотри! Свет складывается в знак!",
+        "en": "Look! The light is forming a symbol!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "sparkle_swirl"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "start_seconds": 80,
+      "duration_seconds": 10,
+      "location": "FOREST_PATH",
+      "camera": {
+        "shot": "wide",
+        "movement": "follow_particles"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Pointing",
+          "facial_expression": "determined"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Он показывает дорогу. Идём!",
+        "en": "It's showing us a path. Let's go!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "forest_theme"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "start_seconds": 90,
+      "duration_seconds": 10,
+      "location": "FOREST_PATH",
+      "camera": {
+        "shot": "medium",
+        "movement": "tracking"
+      },
+      "characters": [
+        {
+          "id": "REEF",
+          "animation": "Walking",
+          "facial_expression": "worried"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "А если там ловушка?",
+        "en": "What if it's a trap?"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "footsteps_grass"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "start_seconds": 100,
+      "duration_seconds": 10,
+      "location": "FOREST_PATH",
+      "camera": {
+        "shot": "medium",
+        "movement": "reverse_tracking"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Walking",
+          "facial_expression": "confident"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Тогда мы будем осторожны. Вместе.",
+        "en": "Then we'll be careful. Together."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "forest_theme"
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "start_seconds": 110,
+      "duration_seconds": 10,
+      "location": "ANCIENT_ARCH",
+      "camera": {
+        "shot": "wide",
+        "movement": "reveal"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Idle",
+          "facial_expression": "curious"
+        },
+        {
+          "id": "REEF",
+          "animation": "Idle",
+          "facial_expression": "amazed"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Кажется, лес нас впускает.",
+        "en": "I think the forest is letting us in."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "stone_rumble",
+          "magic_chime"
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "start_seconds": 120,
+      "duration_seconds": 10,
+      "location": "RUINS_ENTRANCE",
+      "camera": {
+        "shot": "wide",
+        "movement": "dolly_forward"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Это место старше всех историй.",
+        "en": "This place is older than every story."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "ruins_ambience"
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "start_seconds": 130,
+      "duration_seconds": 10,
+      "location": "RUINS_ENTRANCE",
+      "camera": {
+        "shot": "medium",
+        "movement": "orbit"
+      },
+      "characters": [
+        {
+          "id": "REEF",
+          "animation": "Walking",
+          "facial_expression": "focused"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Я видел этот знак в старой книге!",
+        "en": "I've seen this symbol in an old book!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "soft_whoosh"
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "start_seconds": 140,
+      "duration_seconds": 10,
+      "location": "RUNE_WALL",
+      "camera": {
+        "shot": "close",
+        "movement": "macro_push"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Что он означает?",
+        "en": "What does it mean?"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "rune_hum"
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "start_seconds": 150,
+      "duration_seconds": 10,
+      "location": "RUNE_WALL",
+      "camera": {
+        "shot": "medium",
+        "movement": "reaction_cut"
+      },
+      "characters": [
+        {
+          "id": "REEF",
+          "animation": "Scared",
+          "facial_expression": "nervous"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Не знаю. Но мне уже не нравится.",
+        "en": "I don't know. And I already don't like it."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "comic_tension"
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "start_seconds": 160,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "wide",
+        "movement": "subtle_shake"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Idle",
+          "facial_expression": "alert"
+        },
+        {
+          "id": "REEF",
+          "animation": "Idle",
+          "facial_expression": "alarmed"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Держись рядом!",
+        "en": "Stay close!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "stone_rumble"
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "start_seconds": 170,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "wide",
+        "movement": "pull_back"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Ой! Оно проснулось!",
+        "en": "Oh! It's awake!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "energy_wave"
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "start_seconds": 180,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "medium",
+        "movement": "push_in"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Standing 1H Gesture",
+          "facial_expression": "protective"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Не бойся. Я рядом.",
+        "en": "Don't be afraid. I'm here."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "warm_underscore"
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "start_seconds": 190,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "close",
+        "movement": "insert"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Айя, твой кристалл!",
+        "en": "Aya, your crystal!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "crystal_pulse"
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "start_seconds": 200,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "medium",
+        "movement": "low_angle"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Reaching",
+          "facial_expression": "hesitant"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Я думаю, он хочет, чтобы я коснулась его.",
+        "en": "I think it wants me to touch it."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "rising_magic"
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "start_seconds": 210,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "medium",
+        "movement": "reaction_cut"
+      },
+      "characters": [
+        {
+          "id": "REEF",
+          "animation": "Agreeing",
+          "facial_expression": "brave"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Тогда я буду здесь. На всякий случай!",
+        "en": "Then I'll stay right here. Just in case!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "light_comedy_sting"
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "start_seconds": 220,
+      "duration_seconds": 10,
+      "location": "ALTAR",
+      "camera": {
+        "shot": "close",
+        "movement": "slow_push"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Reaching",
+          "facial_expression": "focused"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Пожалуйста, покажи нам, что случилось.",
+        "en": "Please show us what happened."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "crystal_contact"
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "start_seconds": 230,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "wide",
+        "movement": "flash_reveal"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Айя! Ты это видишь?!",
+        "en": "Aya! Do you see that?!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "magical_burst"
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "start_seconds": 240,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "wide",
+        "movement": "orbit_map"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Это… карта?",
+        "en": "Is that… a map?"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "map_ambience"
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "start_seconds": 250,
+      "duration_seconds": 10,
+      "location": "HOLOGRAPHIC_MAP",
+      "camera": {
+        "shot": "medium",
+        "movement": "orbit"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Не просто карта. Это целые миры!",
+        "en": "Not just a map. Entire worlds!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "cosmic_chimes"
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "start_seconds": 260,
+      "duration_seconds": 10,
+      "location": "HOLOGRAPHIC_MAP",
+      "camera": {
+        "shot": "close",
+        "movement": "push_in"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Что-то происходит с этим миром.",
+        "en": "Something is happening to that world."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "dark_pulse"
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "start_seconds": 270,
+      "duration_seconds": 10,
+      "location": "HOLOGRAPHIC_MAP",
+      "camera": {
+        "shot": "close",
+        "movement": "reaction_cut"
+      },
+      "characters": [
+        {
+          "id": "REEF",
+          "animation": "Idle",
+          "facial_expression": "serious"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Если погаснет его сердце, исчезнет весь мир.",
+        "en": "If its heart goes dark, the whole world will disappear."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "low_underscore"
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "start_seconds": 280,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "medium",
+        "movement": "two_shot"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Standing 1H Gesture",
+          "facial_expression": "determined"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Значит, мы должны ему помочь.",
+        "en": "Then we have to help it."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "heroic_theme"
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "start_seconds": 290,
+      "duration_seconds": 10,
+      "location": "HOLOGRAPHIC_MAP",
+      "camera": {
+        "shot": "wide",
+        "movement": "pull_out"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Похоже, нас уже выбрали.",
+        "en": "Looks like we've already been chosen."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "guardian_chime"
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "start_seconds": 300,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "medium",
+        "movement": "push_in"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Standing Greeting",
+          "facial_expression": "warm"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Вместе?",
+        "en": "Together?"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "warm_theme"
+        ]
+      }
+    },
+    {
+      "id": 32,
+      "start_seconds": 310,
+      "duration_seconds": 10,
+      "location": "ALTAR_CHAMBER",
+      "camera": {
+        "shot": "medium",
+        "movement": "two_shot"
+      },
+      "characters": [
+        {
+          "id": "REEF",
+          "animation": "Agreeing",
+          "facial_expression": "happy"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "До последнего кристалла!",
+        "en": "Until the very last crystal!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "hopeful_sting"
+        ]
+      }
+    },
+    {
+      "id": 33,
+      "start_seconds": 320,
+      "duration_seconds": 10,
+      "location": "PORTAL",
+      "camera": {
+        "shot": "wide",
+        "movement": "reveal"
+      },
+      "characters": [],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Наше путешествие начинается сейчас.",
+        "en": "Our journey begins now."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "portal_open"
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "start_seconds": 330,
+      "duration_seconds": 10,
+      "location": "PORTAL",
+      "camera": {
+        "shot": "medium",
+        "movement": "tracking"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Walking",
+          "facial_expression": "determined"
+        },
+        {
+          "id": "REEF",
+          "animation": "Walking",
+          "facial_expression": "hesitant"
+        }
+      ],
+      "dialogue": {
+        "speaker": "REEF",
+        "ru": "Только скажи, что там нет огромных пауков!",
+        "en": "Just tell me there aren't giant spiders!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "portal_hum",
+          "footsteps"
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "start_seconds": 340,
+      "duration_seconds": 10,
+      "location": "PORTAL",
+      "camera": {
+        "shot": "close",
+        "movement": "reaction_cut"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Idle",
+          "facial_expression": "playful"
+        },
+        {
+          "id": "REEF",
+          "animation": "Scared",
+          "facial_expression": "comic_fear"
+        }
+      ],
+      "dialogue": {
+        "speaker": "AYA",
+        "ru": "Не обещаю!",
+        "en": "I can't promise that!"
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "comedy_sting"
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "start_seconds": 350,
+      "duration_seconds": 10,
+      "location": "PORTAL",
+      "camera": {
+        "shot": "wide",
+        "movement": "backlit_silhouette"
+      },
+      "characters": [
+        {
+          "id": "AYA",
+          "animation": "Walking",
+          "facial_expression": "heroic"
+        },
+        {
+          "id": "REEF",
+          "animation": "Walking",
+          "facial_expression": "excited"
+        }
+      ],
+      "dialogue": {
+        "speaker": "NARRATOR",
+        "ru": "Хранители миров. История только начинается.",
+        "en": "Guardians of the Worlds. The story is just beginning."
+      },
+      "audio": {
+        "music": "episode_score_cue",
+        "sfx": [
+          "theme_end",
+          "title_hit"
+        ]
+      }
+    }
+  ]
+}
